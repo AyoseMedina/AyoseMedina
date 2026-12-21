@@ -4,6 +4,15 @@
 
 I lead IT at **Grupo MOS** and write software for the teams I support. I introduced AI agents to automate internal workflows. I also build native Android and iPhone apps, develop ERP extensions and manage the servers behind business applications.
 
+## 💼 Case studies
+
+| [AgentFlow ↗](https://github.com/AyoseMedina/AgentFlow) | [StockPilot ↗](https://github.com/AyoseMedina/StockPilot) |
+| :--- | :--- |
+| [![AgentFlow illustrative dashboard](https://raw.githubusercontent.com/AyoseMedina/AgentFlow/main/overview.svg)](https://github.com/AyoseMedina/AgentFlow) | [![StockPilot illustrative dashboard](https://raw.githubusercontent.com/AyoseMedina/StockPilot/main/overview.svg)](https://github.com/AyoseMedina/StockPilot) |
+| **Enterprise AI** · Why can two equally busy days require different levels of human review? | **Retail operations** · Should a store with more stock always send units to one with less? |
+
+*Both examples use fictional data. The underlying software is private.*
+
 ## 📱 Native mobile development
 
 I built music streaming clients for both platforms and worked on the API behind them. When a phone loses its connection, listeners can keep playing downloaded tracks.
