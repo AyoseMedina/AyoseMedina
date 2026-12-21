@@ -1,83 +1,31 @@
-<h1 align="center">Hi 👋, I'm Ayose Medina</h1>
-
-<h3 align="center">
-IT Manager • Python Developer • System Administrator • AI Enthusiast
-</h3>
-
-<p align="center">
-Passionate about automation, software development and building practical solutions that solve real-world problems.
-</p>
+<h1 align="center">Ayose Medina</h1>
+<p align="center"><strong>IT Director at Grupo MOS · AI &amp; Automation · Python &amp; SQL Server</strong></p>
+<p align="center">Las Palmas, Canary Islands, Spain &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://ayosemedinasantana.ddns.net">Website</a></p>
 
 ---
 
-## 👨‍💻 About Me
+I lead IT at Grupo MOS and write software for the teams I support. I introduced AI agents to handle internal business processes, and I work directly on the Python tools, databases and infrastructure behind our day-to-day operations.
 
-- 💼 IT Manager
-- 🐍 Python Developer
-- 🗄️ SQL Server & Database Automation
-- 🖥️ Linux (Debian/Ubuntu) & Windows Administration
-- ☁️ Microsoft 365 & Azure
-- 🤖 Artificial Intelligence & Automation
-- 🌐 Networking & Infrastructure
-- 📊 Data Analysis
+## Featured project
 
----
+### [llm-codex](https://github.com/AyoseMedina/llm-codex) · Local AI in the terminal
 
-## 🚀 Tech Stack
+I built this Python CLI to work with a language model running on my own machine through LM Studio. It can generate and edit code from a plain-language request or start an interactive chat in the terminal.
 
-### Languages
+```bash
+llm-codex "Write a Python function that removes duplicate rows from a CSV file"
+```
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+[Read the setup guide](https://github.com/AyoseMedina/llm-codex#readme) · [Browse the source](https://github.com/AyoseMedina/llm-codex)
 
-### Systems
+## Where I work hands-on
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+| Area | What I do | Tools |
+| --- | --- | --- |
+| AI & automation | Build agents and scripts for recurring business tasks | Python, LLMs |
+| Data | Automate database operations and analyse business data | SQL Server, Python |
+| Infrastructure | Administer servers, networks and cloud services | Debian, Ubuntu, Windows, Azure, Microsoft 365 |
 
-### Technologies
+I also work with **Java** and use **Git** for version control. My current interests include backend development and cybersecurity.
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyoseMedina&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AyoseMedina&theme=github_dark" />
-</p>
-
----
-
-## 🔥 Current Interests
-
-- Artificial Intelligence
-- Automation
-- System Administration
-- Networking
-- Cybersecurity
-- Backend Development
-- Data Analysis
-
----
-
-## 🌍 Website
-
-🔗 https://ayosemedinasantana.ddns.net
-
----
-
-## 📫 Let's Connect
-
-Feel free to explore my repositories, contribute, or get in touch.
-
-> "Turning ideas into working software."
+[Connect with me on LinkedIn →](https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/)
