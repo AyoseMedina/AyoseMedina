@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/AyoseMedina/AyoseMedina/blob/main/README.es.md">Español</a> &nbsp; · &nbsp; <strong>English</strong></p>
+
 ![Ayose Medina — IT Director at Grupo MOS, Las Palmas, Canary Islands](./ayose-medina.svg)
 
 <p align="center"><a href="https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="https://ayosemedinasantana.ddns.net"><strong>Personal website</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AyoseMedina?tab=repositories"><strong>Repositories</strong></a></p>
