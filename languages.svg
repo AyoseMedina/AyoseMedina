@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="448" viewBox="0 0 1100 448">
+<rect width="1100" height="448" rx="22" fill="#0e1933"/>
+<g font-family="Arial, sans-serif" fill="#f2f6ff">
+<text x="38" y="51" font-size="29" font-weight="bold">Repositories by primary language</text>
+<text x="1058" y="50" fill="#76eddc" font-size="19" text-anchor="end">21 DEC 2026</text>
+<g transform="translate(40 90)"><text y="7" font-size="21">Python</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="784.00" height="16" rx="8" fill="#63eed1"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">41</text></g>
+<g transform="translate(40 129)"><text y="7" font-size="21">HTML</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="267.71" height="16" rx="8" fill="#f99986"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">14</text></g>
+<g transform="translate(40 168)"><text y="7" font-size="21">PHP</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="95.61" height="16" rx="8" fill="#b29aff"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">5</text></g>
+<g transform="translate(40 207)"><text y="7" font-size="21">Kotlin</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="76.49" height="16" rx="8" fill="#67bfff"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">4</text></g>
+<g transform="translate(40 246)"><text y="7" font-size="21">AL</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="19.12" height="16" rx="8" fill="#ffd380"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">1</text></g>
+<g transform="translate(40 285)"><text y="7" font-size="21">Objective-C</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="19.12" height="16" rx="8" fill="#ff86ab"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">1</text></g>
+<g transform="translate(40 324)"><text y="7" font-size="21">JavaScript</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="19.12" height="16" rx="8" fill="#f4e181"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">1</text></g>
+<g transform="translate(40 363)"><text y="7" font-size="21">T-SQL</text><rect x="160" y="-8" width="784" height="16" rx="8" fill="#223355"/><rect x="160" y="-8" width="19.12" height="16" rx="8" fill="#9cb0ff"/><text x="1015" y="7" font-size="22" font-weight="bold" text-anchor="end">1</text></g>
+<text x="40" y="418" font-size="18" fill="#b7c8e3">68 public and private repositories with a detected language · 3 unclassified repositories excluded</text></g></svg>
