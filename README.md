@@ -1,31 +1,59 @@
-<h1 align="center">Ayose Medina</h1>
-<p align="center"><strong>IT Director at Grupo MOS · AI &amp; Automation · Python &amp; SQL Server</strong></p>
-<p align="center">Las Palmas, Canary Islands, Spain &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://ayosemedinasantana.ddns.net">Website</a></p>
+![Ayose Medina — IT Director at Grupo MOS, Las Palmas, Canary Islands](./ayose-medina.svg)
 
----
+<p align="center"><a href="https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="https://ayosemedinasantana.ddns.net"><strong>Personal website</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AyoseMedina?tab=repositories"><strong>Repositories</strong></a></p>
 
-I lead IT at Grupo MOS and write software for the teams I support. I introduced AI agents to handle internal business processes, and I work directly on the Python tools, databases and infrastructure behind our day-to-day operations.
+I lead IT at **Grupo MOS** and write software for the teams I support. I introduced AI agents to automate internal workflows. I also build native Android and iPhone apps, develop ERP extensions and manage the servers behind business applications.
 
-## Featured project
+## 📱 Native mobile development
 
-### [llm-codex](https://github.com/AyoseMedina/llm-codex) · Local AI in the terminal
+I built music streaming clients for both platforms and worked on the API behind them. When a phone loses its connection, listeners can keep playing downloaded tracks.
 
-I built this Python CLI to work with a language model running on my own machine through LM Studio. It can generate and edit code from a plain-language request or start an interactive chat in the terminal.
+| **Android** | **iPhone & CarPlay** |
+| :--- | :--- |
+| `Kotlin` · `Jetpack Compose` · `Room` | `Swift` · `SwiftUI` · `AVQueuePlayer` |
+| HLS streaming and offline downloads with Media3, local storage and warehouse apps. | Music playback, offline libraries, in-car controls with CarPlay and casting with Google Cast. |
 
-```bash
-llm-codex "Write a Python function that removes duplicate rows from a CSV file"
-```
+## 🚀 Public projects
 
-[Read the setup guide](https://github.com/AyoseMedina/llm-codex#readme) · [Browse the source](https://github.com/AyoseMedina/llm-codex)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🖥️ <a href="https://github.com/AyoseMedina/InfraPilot">InfraPilot</a></h3>
+<p>Monitor Windows and Linux hosts from a single dashboard. Track resource usage, check services and inventory servers.</p>
+<code>Python</code> <code>FastAPI</code> <code>Docker</code>
+</td>
+<td width="50%" valign="top">
+<h3>🎮 <a href="https://github.com/AyoseMedina/PokeVault">PokéVault</a></h3>
+<p>A self-hosted Pokémon bank for generations I–V. Organise boxes and move Pokémon between emulator saves on the R36S and ArkOS.</p>
+<code>JavaScript</code> <code>Node.js</code> <code>Docker</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>🧠 <a href="https://github.com/AyoseMedina/llm-codex">llm-codex</a></h3>
+<p>Generate and edit code from the terminal using a language model running locally in LM Studio.</p>
+<code>Python</code> <code>CLI</code> <code>Local LLMs</code>
+</td>
+<td valign="top">
+<h3>🐧 <a href="https://github.com/AyoseMedina/vpnLinux">vpnLinux</a></h3>
+<p>Manage OpenVPN connections on Linux with a lightweight desktop client, a system tray icon and live logs.</p>
+<code>Python</code> <code>Linux</code> <code>OpenVPN</code>
+</td>
+</tr>
+</table>
 
-## Where I work hands-on
+## 🛠️ Business software & infrastructure
 
-| Area | What I do | Tools |
-| --- | --- | --- |
-| AI & automation | Build agents and scripts for recurring business tasks | Python, LLMs |
-| Data | Automate database operations and analyse business data | SQL Server, Python |
-| Infrastructure | Administer servers, networks and cloud services | Debian, Ubuntu, Windows, Azure, Microsoft 365 |
+| Area | What I build and maintain |
+| :--- | :--- |
+| **Retail & ERP** | Dynamics 365 Business Central extensions in AL, inventory workflows, point-of-sale tools and Shopify integrations. |
+| **AI & automation** | AI agents, Python scripts for accounting tasks and automated employee onboarding. |
+| **APIs & web** | REST APIs with FastAPI and Flask, PHP intranets, employee portals and time tracking. |
+| **Data & reporting** | Retail KPI dashboards and SQL reporting with SQL Server, T-SQL, PostgreSQL and SQLite. |
+| **Systems & cloud** | Debian, Ubuntu, Windows, Docker Compose, networking, Azure and Microsoft 365. |
 
-I also work with **Java** and use **Git** for version control. My current interests include backend development and cybersecurity.
+## 📊 Code across my repositories
 
-[Connect with me on LinkedIn →](https://www.linkedin.com/in/ayose-carmelo-medina-santana-199454116/)
+![Primary languages by repository count — Python 41, HTML 14, PHP 5, Kotlin 4, AL 1, Objective-C 1, JavaScript 1 and T-SQL 1](./languages.svg)
+
+GitHub assigns one primary language per repository. Secondary languages such as Swift can be part of a project without appearing in this chart.
